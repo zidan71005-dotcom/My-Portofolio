@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useTypewriter } from '../hooks/useTypewriter';
+import profileImg from '../assets/img/zidan.jpeg';
 
 const Hero = () => {
   const typedRoles = useTypewriter([
@@ -62,7 +63,7 @@ const Hero = () => {
             >
               <div className="w-full h-full rounded-full overflow-hidden border-4 border-white shadow-2xl relative bg-gray-100 flex items-center justify-center">
                  <img 
-                   src="/src/assets/img/zidan.jpeg" 
+                   src={profileImg} 
                    alt="Muhamad Zidan" 
                    className="w-full h-full object-cover"
                    onError={(e) => {
